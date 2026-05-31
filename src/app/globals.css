@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #fbfaf7;
+  --color-foreground: #211f1b;
+  --color-charcoal: #211f1b;
+  --color-charcoal-soft: #302d28;
+  --color-cream: #fbfaf7;
+  --color-stone: #ece4d9;
+  --color-stone-dark: #cdbda8;
+  --color-gold: #bc8739;
+  --color-gold-soft: #d7ad6b;
+  --color-oak: #a87142;
+  --color-sage: #6d765f;
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(251, 250, 247, 0.96)),
+    radial-gradient(circle at 18% 8%, rgba(188, 135, 57, 0.12), transparent 24rem),
+    #fbfaf7;
+  color: #211f1b;
+  font-family: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(188, 135, 57, 0.28);
+}
+
+.container-shell {
+  width: min(100% - 32px, 1180px);
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding-block: clamp(72px, 8vw, 118px);
+}
+
+.display-type {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #bf8433 0%, #e0b66f 48%, #9d6628 100%);
+}
+
+.charcoal-panel {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0)),
+    #211f1b;
+  color: #fbfaf7;
+}
+
+.stone-panel {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(251, 250, 247, 0.9)),
+    linear-gradient(45deg, rgba(188, 135, 57, 0.08), transparent 34%),
+    #efe8dd;
+}
+
+.marble-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.marble-line::before {
+  background:
+    linear-gradient(112deg, transparent 0%, rgba(188, 135, 57, 0.18) 18%, transparent 30%),
+    linear-gradient(42deg, transparent 0%, rgba(33, 31, 27, 0.08) 44%, transparent 54%);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid rgba(33, 31, 27, 0.14);
+  background: rgba(255, 255, 255, 0.88);
+  color: #211f1b;
+  outline: none;
+  padding: 0.95rem 1rem;
+  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.field:focus {
+  border-color: rgba(188, 135, 57, 0.72);
+  box-shadow: 0 0 0 4px rgba(188, 135, 57, 0.13);
+  background: #fff;
+}
+
+.field::placeholder {
+  color: rgba(33, 31, 27, 0.5);
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 4px rgba(188, 135, 57, 0.22);
+}
